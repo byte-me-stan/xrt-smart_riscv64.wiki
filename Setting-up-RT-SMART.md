@@ -2,13 +2,17 @@
 
 ## Chapter 1: Setting up
 
+Setting up the RT-Smart micro-kernel is simple and straight forward with WSL 2 (Windows Subsystem for Linux). This setting up tutorial is done on Microsoft Windows 11 Home (Processor 11th Gen Intel(R) Core(TM) 2.8GHz with 12GB RAM. RT-SMART uses RT-Thread as a subsystm.
+
+Also do take note that there is no IDE available for RT-SMART for now.
+
 ### 1) How to install wsl (windows subsystem for Linux)
 
-https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview
+In order to install the Windows Subsystem for Linux, follow the tutorial from here [Link](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
 
 ### 2) RT-Smart installation and compilation guide
 
-https://github.com/Guozhanxin/rtthread-smart
+Then, follow the RT-Smart Compilation Instructions [Link](https://github.com/Guozhanxin/rtthread-smart).
 
 
 replace arm with riscv64 or respective architecture.
