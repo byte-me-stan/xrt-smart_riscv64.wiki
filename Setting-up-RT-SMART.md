@@ -32,3 +32,11 @@ msh /> mkfs virtio-blk0
 ![image](https://user-images.githubusercontent.com/98496195/197479692-4669ea3c-31e4-40ac-83cd-c6f1549edabb.png)
 
 ![image](https://user-images.githubusercontent.com/98496195/197479881-873f7c4a-a78d-44f8-89c2-4ac4dac58838.png)
+
+
+### 5) Disk full error
+
+![image](https://user-images.githubusercontent.com/98496195/200987409-7f4cc936-8330-4f02-b5cc-8d072ffac0d1.png)
+
+65536k SD card may be too small for you. You can try to increase the size of the SD card,like this dd if=/dev/zero of=sdroot.bin bs=1M count=12
+
