@@ -12,38 +12,43 @@ In order to install the Windows Subsystem for Linux, follow the tutorial from he
 
 ### 2) RT-Smart installation and compilation guide
 
-
-
-To set the environment 
+#### To set the environment 
 #source smart-env.bat riscv64 
 
-To download the respective tool chain change working directory to rtthread-smart/tools
+#### To download the respective tool chain change working directory to rtthread-smart/tools
 #python3 get_toolchains.py riscv64
 
-Update the sub-module
+#### Update the sub-module
 
 #git submodule init
 #git submodule update
 
-After the submodule is updated, it needs to switch to the rt-smart branch:
+#### After the submodule is updated, it needs to switch to the rt-smart branch:
 
 #cd kernel
 #git checkout rt-smart
 
-And update kernel's rt-smart branch to the latest version
+#### And update kernel's rt-smart branch to the latest version
 
 #git pull origin rt-smart
 
 Reference : RT-Smart Compilation Instructions [Link](https://github.com/Guozhanxin/rtthread-smart).
             replace arm with riscv64 or respective architecture.
 
+#### If you are getting an error with get_toolchain.py as following, 
+
+![image](https://user-images.githubusercontent.com/98496195/201149151-9e70b412-a5ca-404f-80f8-8e44e6671002.png)
+
+download it manually using the below command
+#wget http://117.143.63.254:9012/www/rt-smart/riscv64-linux-musleabi_for_x86_64-pc-linux-gnu_latest.tar.bz2
+
+and untar to rtthread-smart/tools/gnu_gcc directory.
+
 ### 3) Mount the file system
 
 If the file system has not mounted as following, you can format the file system and reboot the qemu:
 
-
 ![image](https://user-images.githubusercontent.com/98496195/196486491-311b1d8b-30ea-4417-8886-68ba26fcd594.png)
-
 
 msh /> mkfs virtio-blk0
 
