@@ -12,10 +12,29 @@ In order to install the Windows Subsystem for Linux, follow the tutorial from he
 
 ### 2) RT-Smart installation and compilation guide
 
-Then, follow the RT-Smart Compilation Instructions [Link](https://github.com/Guozhanxin/rtthread-smart).
 
 
-replace arm with riscv64 or respective architecture.
+To set the environment 
+#source smart-env.bat riscv64 
+
+To download the respective tool chain change working directory to rtthread-smart/tools
+#python3 get_toolchains.py riscv64
+
+Update the sub-module
+
+git submodule init
+git submodule update
+
+After the submodule is updated, it needs to switch to the rt-smart branch:
+
+cd kernel
+git checkout rt-smart
+
+# 并And update kernel's rt-smart branch to the latest version
+git pull origin rt-smart
+
+Reference : RT-Smart Compilation Instructions [Link](https://github.com/Guozhanxin/rtthread-smart).
+            replace arm with riscv64 or respective architecture.
 
 ### 3) Mount the file system
 
