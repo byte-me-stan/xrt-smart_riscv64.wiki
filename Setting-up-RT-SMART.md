@@ -63,5 +63,18 @@ msh /> mkfs virtio-blk0
 
 ![image](https://user-images.githubusercontent.com/98496195/200987409-7f4cc936-8330-4f02-b5cc-8d072ffac0d1.png)
 
-65536k SD card may be too small for you. You can try to increase the size of the SD card,like this dd if=/dev/zero of=sdroot.bin bs=1M count=12
+65536k SD card may be too small for you. You can try to increase the size of the SD card,like this 
 
+dd if=/dev/zero of=sdroot.bin bs=1M count=12
+
+then rename the sdroot.bin to sd.bin and copy to the destination folder /kernel/bsp/quem-virtu-riscv/
+
+### 6) Error: unrecognized opcode `fence.i`, extension `zifencei` required while compiling rtthread.elf
+
+Found similar bug here https://www.mail-archive.com/bug-binutils@gnu.org/msg39789.html
+
+![image](https://user-images.githubusercontent.com/98496195/201574179-bc2493ab-0fa5-4e82-a8de-d32dbf618cf7.png)
+
+ fix it by appending zifencei in your -march in rtconfig.py which looks like this:|
+
+    DEVICE  = ' -mcmodel=medany -march=rv64imaczifencei -mabi=lp64 '
