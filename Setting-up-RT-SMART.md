@@ -77,9 +77,23 @@ Found similar bug here https://www.mail-archive.com/bug-binutils@gnu.org/msg3978
 
  fix it by appending zifencei in your -march in /kernel/bsp/qemu-virt64-riscv/rtconfig.py which looks like this:|
 
-    DEVICE  = ' -mcmodel=medany -march=rv64imaczifencei -mabi=lp64 '
-
-Note: 
-if running on wsl2 should be like this in -march=rv64imac_zifencei_zicsr.
+        DEVICE  = ' -mcmodel=medany -march=rv64imafdcv_zifencei -mabi=lp64d'
 
 Well, every time compiler asks you what is required, you can fix this type of error by appending that character to -march= in the end. But I suppose you should disable FPU support by using scons --menuconfig.
+
+### 7) Error: Failed to merge target specific data of file /root/rtthread-smart-tool
+
+![image](https://user-images.githubusercontent.com/98496195/202118444-17f17339-8a78-4757-878a-b67d132ea4c9.png)
+
+Disable the FPU  by running scons --menuconfig under bsp/qemu-virt64-riscv
+
+![image](https://user-images.githubusercontent.com/98496195/202118477-96189e21-1804-4083-a14e-b116712a31ee.png)
+
+then modify the compilation script rtconfig.py as below;
+
+#riscv64-unknown-linux-musl-gcc -v
+
+take note of the -march and -mabi to reflect exactly same in rtconfig.py compilations file.
+
+Reference : https://gitee.com/rtthread/rt-thread/blob/rt-smart/bsp/qemu-virt64-riscv/README.md
+
