@@ -97,3 +97,8 @@ take note of the -march and -mabi to reflect exactly same in rtconfig.py compila
 
 Reference : https://gitee.com/rtthread/rt-thread/blob/rt-smart/bsp/qemu-virt64-riscv/README.md
 
+It will be helpful to have a basic idea of what RISC-V ISA is though. What we are doing here with those characters is telling the compiler what ISA we are using.
+
+![image](https://user-images.githubusercontent.com/98496195/202120016-1318abbd-7a8d-47fc-a415-fd6007036ae4.png)
+
+
