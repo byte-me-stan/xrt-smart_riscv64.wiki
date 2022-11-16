@@ -75,7 +75,7 @@ Found similar bug here https://www.mail-archive.com/bug-binutils@gnu.org/msg3978
 
 ![image](https://user-images.githubusercontent.com/98496195/201574179-bc2493ab-0fa5-4e82-a8de-d32dbf618cf7.png)
 
- fix it by appending zifencei in your -march in rtconfig.py which looks like this:|
+ fix it by appending zifencei in your -march in /kernel/bsp/qemu-virt64-riscv/rtconfig.py which looks like this:|
 
     DEVICE  = ' -mcmodel=medany -march=rv64imaczifencei -mabi=lp64 '
 
