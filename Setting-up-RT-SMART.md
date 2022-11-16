@@ -80,4 +80,6 @@ Found similar bug here https://www.mail-archive.com/bug-binutils@gnu.org/msg3978
     DEVICE  = ' -mcmodel=medany -march=rv64imaczifencei -mabi=lp64 '
 
 Note: 
+if running on wsl2 should be like this in -march=rv64imac_zifencei_zicsr.
+
 Well, every time compiler asks you what is required, you can fix this type of error by appending that character to -march= in the end. But I suppose you should disable FPU support by using scons --menuconfig.
