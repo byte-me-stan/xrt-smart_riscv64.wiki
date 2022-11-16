@@ -78,3 +78,6 @@ Found similar bug here https://www.mail-archive.com/bug-binutils@gnu.org/msg3978
  fix it by appending zifencei in your -march in rtconfig.py which looks like this:|
 
     DEVICE  = ' -mcmodel=medany -march=rv64imaczifencei -mabi=lp64 '
+
+Note: 
+Well, every time compiler asks you what is required, you can fix this type of error by appending that character to -march= in the end. But I suppose you should disable FPU support by using scons --menuconfig.
