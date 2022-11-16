@@ -101,4 +101,12 @@ It will be helpful to have a basic idea of what RISC-V ISA is though. What we ar
 
 ![image](https://user-images.githubusercontent.com/98496195/202120016-1318abbd-7a8d-47fc-a415-fd6007036ae4.png)
 
+### 8) userapps scons compilation error
+
+![image](https://user-images.githubusercontent.com/98496195/202142690-0009b089-f0e4-419b-8e49-510c4112f5b3.png)
+
+The library (the librtthread.a you are linking) we deployed is for soft-float (no 'd') and you should use the toolchain without double float support. Maybe you can try to run gettoolchain.py again. 
+It's possible to distinguish if an elf file is soft-float or not; by inspecting its header with any ELF tool you like. You will see a flag in its header indicating its property.
+
+![image](https://user-images.githubusercontent.com/98496195/202143061-455dc579-822e-4a3c-b09e-194e35da0057.png)
 
