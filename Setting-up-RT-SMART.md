@@ -94,6 +94,7 @@ then modify the compilation script rtconfig.py as below;
 #riscv64-unknown-linux-musl-gcc -v
 
 take note of the -march and -mabi to reflect exactly same in rtconfig.py compilations file.
+(RISCV Compiler Reference - https://www.sifive.com/blog/all-aboard-part-1-compiler-args)
 
 Reference : https://gitee.com/rtthread/rt-thread/blob/rt-smart/bsp/qemu-virt64-riscv/README.md
 
