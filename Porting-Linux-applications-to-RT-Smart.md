@@ -12,5 +12,7 @@ Reference for toolchain
 
 https://mindchasers.com/dev/rv-getting-started
 
-Toolchain original link
-https://github.com/riscv-collab/riscv-gnu-toolchain
+Riscv-collab
+
+[riscv-collab](https://github.com/riscv-collab/riscv-gnu-toolchain) is the upstream that most risc-v toolchains derived from. However, for an OS with user space support, it requires a specific toolchain with stuff like build-in header etc. Hence, it's impossible to build an app runs in RT-Smart environment with a Linux toolchain.
+
