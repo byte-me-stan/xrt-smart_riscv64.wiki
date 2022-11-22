@@ -12,6 +12,10 @@ In order to install the Windows Subsystem for Linux, follow the tutorial from he
 
 ### 2) RT-Smart installation and compilation guide
 
+#### git checkout 
+
+https://github.com/Guozhanxin/rtthread-smart
+
 #### To set the environment 
 #source smart-env.bat riscv64 
 
