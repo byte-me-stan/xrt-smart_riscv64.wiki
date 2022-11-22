@@ -9,3 +9,6 @@ https://www-rt--thread-org.translate.goog/document/site/?_x_tr_sl=auto&_x_tr_tl=
 Reference for toolchain
 
 https://mindchasers.com/dev/rv-getting-started
+
+Toolchain original link
+https://github.com/riscv-collab/riscv-gnu-toolchain
