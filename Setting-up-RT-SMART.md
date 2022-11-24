@@ -105,7 +105,11 @@ Reference : https://gitee.com/rtthread/rt-thread/blob/rt-smart/bsp/qemu-virt64-r
 It will be helpful to have a basic idea of what RISC-V ISA is though. What we are doing here with those characters is telling the compiler what ISA we are using.
 
 ![image](https://user-images.githubusercontent.com/98496195/202120016-1318abbd-7a8d-47fc-a415-fd6007036ae4.png)
+
+
 RISC-V ISA Modular - https://www.youtube.com/watch?v=bUF7_hCqLcc
+RISC-V Core Platform - https://www.youtube.com/watch?v=170bnICTnLA
+
 ### 8) userapps scons compilation error
 
 ![image](https://user-images.githubusercontent.com/98496195/202142690-0009b089-f0e4-419b-8e49-510c4112f5b3.png)
