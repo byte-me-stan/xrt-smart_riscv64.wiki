@@ -109,7 +109,7 @@ It will be helpful to have a basic idea of what RISC-V ISA is though. What we ar
 
 RISC-V ISA Modular - https://www.youtube.com/watch?v=bUF7_hCqLcc
 RISC-V Core Platform - https://www.youtube.com/watch?v=170bnICTnLA
-
+RISC-V An Introduction to RISCV Architecture - https://www.youtube.com/watch?v=m8DqCTogb8w&t=584s
 ### 8) userapps scons compilation error
 
 ![image](https://user-images.githubusercontent.com/98496195/202142690-0009b089-f0e4-419b-8e49-510c4112f5b3.png)
